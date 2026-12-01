@@ -13,7 +13,7 @@
 | **Windows** | `.exe` Installer | Available in [Releases](../../releases/latest) |
 | **Android** | `.apk` Package | Available in [Releases](../../releases/latest) |
 | **Linux** | `.deb` | Available in [Releases](../../releases/latest) |
-| **macOS** | `.dmg` Installer | Coming soon |
+| **macOS** | `.dmg` Installer in [Releases](../../releases/latest)  |
 | **iOS** | App Store | Coming soon |
 
 ---
